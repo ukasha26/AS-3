@@ -1,0 +1,46 @@
+
+/* TASK 1: The Global Reset is missing something crucial. 
+   Add the property that includes padding and borders in the element's total width and height. */
+* {
+    margin: 0;
+    padding: 0;
+    /* ADD BOX SIZING HERE */
+    box-sizing: border-box;
+    
+}
+
+body { font-family: sans-serif; background-color: #f4f1ea; overflow-x: hidden; }
+.navbar { background: #2c3e50; color: white; padding: 15px; display: flex; justify-content: space-between; }
+.navbar a { color: #f1c40f; text-decoration: none; }
+
+/* TASK 2: Use Google Fonts or @font-face to make this heading look like a classic book title */
+.fancy-heading {
+    font-size: 3rem;
+    color: #8e44ad;
+    margin-bottom: 20px;
+    font-family: 'Lora', serif;
+    
+
+ 
+ 
+}
+
+/* The Bug: This container is 100vw, but with 50px padding, it becomes 100vw + 100px. 
+   If Task 1 is done correctly, this bug will disappear automatically! */
+.book-container {
+    width: 100vw;
+    padding: 50px; 
+    background: white;
+    
+
+}
+
+/* TASK 3: Apply CSS Multiple Columns here */
+.long-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    column-count: 3;
+    column-gap: 40px;
+
+}
+
